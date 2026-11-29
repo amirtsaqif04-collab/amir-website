@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Comments | Amir's Personal Website</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">AMIR<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav"><a href="index.html">Home</a><a href="biodata.html">My Biodata</a><a href="portfolio.html">My Portfolio</a><a href="video.html">My Video</a><a class="active" href="comments.html">Your Comments</a></nav>
+  </header>
+  <main class="page-main">
+    <section class="page-heading"><p class="eyebrow">04 / GET IN TOUCH</p><h1>Your <span>Comments</span></h1><p>Your feedback and suggestions are welcome.</p></section>
+    <section class="contact-layout">
+      <div class="contact-copy"><p class="eyebrow">LET'S CONNECT</p><h2>Thank you for<br>visiting my website.</h2><p>Please complete the form to share your thoughts about this personal website. Your feedback can help me improve my work.</p><div class="contact-detail"><span>EMAIL</span><strong>your-email@example.com</strong></div><div class="contact-detail"><span>LOCATION</span><strong>Sabah, Malaysia</strong></div></div>
+      <form class="comment-form" id="commentForm">
+        <label for="visitorName">Your name</label><input id="visitorName" name="visitorName" type="text" placeholder="Enter your name" required>
+        <label for="visitorEmail">Email address</label><input id="visitorEmail" name="visitorEmail" type="email" placeholder="name@example.com" required>
+        <label for="rating">Website rating</label><select id="rating" name="rating" required><option value="">Choose a rating</option><option>Excellent</option><option>Good</option><option>Average</option><option>Needs improvement</option></select>
+        <label for="message">Your comments</label><textarea id="message" name="message" rows="5" placeholder="Write your feedback here..." required></textarea>
+        <button class="btn" type="submit">Submit Feedback →</button>
+        <p class="form-message" id="formMessage" role="status"></p>
+        <p class="note">Demo form: it validates input and displays a confirmation, but does not send or save submissions. A server-side service is needed for real submission storage.</p>
+      </form>
+    </section>
+  </main>
+  <footer><span>© <span class="year"></span> Amir's Personal Website</span><span>Designed for IM22503</span></footer>
+</body>
+</html>
